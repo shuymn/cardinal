@@ -49,27 +49,27 @@ url_api = "https://api.github.com/repos/betterleaks/betterleaks/releases/assets/
 provenance = "cosign"
 
 [[tools."github:babarot/gh-infra"]]
-version = "0.22.1"
+version = "0.22.2"
 backend = "github:babarot/gh-infra"
 specifiers = ["0"]
 
 [tools."github:babarot/gh-infra"."platforms.linux-x64"]
-checksum = "sha256:f814a99c93c6af74ffa71d64381209f77a0e649d22e035cda50d4d91b3b14c6e"
+checksum = "sha256:01b92fd282cb728222e25fdfbe422de3d3bd777557dec0051aa3b47eb95f7d87"
 checksum_source = "mise-versions"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.22.1/gh-infra_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/825188073"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.22.2/gh-infra_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/840388979"
 
 [tools."github:babarot/gh-infra"."platforms.macos-arm64"]
-checksum = "sha256:d518f98775ed01672cf0f5a3c9d638022c94c8eb1b080527c88e22c744666113"
+checksum = "sha256:6437706a3be4713edc718ea916734a49db9ab451739cff771d54b6ff49fc785b"
 checksum_source = "mise-versions"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.22.1/gh-infra_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/825187992"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.22.2/gh-infra_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/840388886"
 
 [tools."github:babarot/gh-infra"."platforms.windows-x64"]
-checksum = "sha256:b6f321b1f8f7f89c44de6a6422e04c4fe956b791e5fef2b18600fc92baca2710"
+checksum = "sha256:648ad846ac8c496ba6c4685003fa5b3cf52fefa5df784cbb17771d11cd57aeae"
 checksum_source = "mise-versions"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.22.1/gh-infra_windows_amd64.zip"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/825188064"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.22.2/gh-infra_windows_amd64.zip"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/840388937"
 
 [[tools."github:nextest-rs/nextest"]]
 version = "0.9.152"
