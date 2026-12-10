@@ -16,4 +16,4 @@ jobs:
   lint:
     permissions:
       contents: read
-    uses: shuymn/github-actions/.github/workflows/gha.yml@cd5fdbe36d81019a894ad139196c544e9bd416a1 # main
+    uses: shuymn/github-actions/.github/workflows/gha.yml@1916da75f157ecc1b104aa6d7f3435e612be075e # main
