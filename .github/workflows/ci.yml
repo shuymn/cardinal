@@ -41,7 +41,7 @@ jobs:
       - name: Set up mise
         uses: jdx/mise-action@236a21c3b91f5db6d4e174b348674a0f0caac06d # v5.2.9
         with:
-          version: 2026.11.8
+          version: 2026.12.15
           install_args: rust github:nextest-rs/nextest
 
       # The toolchain is part of the key through mise.lock, so a toolchain
@@ -116,7 +116,7 @@ jobs:
       - name: Set up mise
         uses: jdx/mise-action@236a21c3b91f5db6d4e174b348674a0f0caac06d # v5.2.9
         with:
-          version: 2026.11.8
+          version: 2026.12.15
           install_args: rust github:nextest-rs/nextest
 
       # The toolchain is part of the key through mise.lock, so a toolchain
@@ -207,7 +207,7 @@ jobs:
       - name: Set up mise
         uses: jdx/mise-action@236a21c3b91f5db6d4e174b348674a0f0caac06d # v5.2.9
         with:
-          version: 2026.11.8
+          version: 2026.12.15
           install_args: rust github:nextest-rs/nextest
 
       # The toolchain is part of the key through mise.lock, so a toolchain
