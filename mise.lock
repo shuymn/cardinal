@@ -49,26 +49,26 @@ url_api = "https://api.github.com/repos/betterleaks/betterleaks/releases/assets/
 provenance = "cosign"
 
 [[tools."github:babarot/gh-infra"]]
-version = "0.25.0"
+version = "0.26.0"
 backend = "github:babarot/gh-infra"
 specifiers = ["0"]
 
 [tools."github:babarot/gh-infra"."platforms.linux-x64"]
-checksum = "sha256:6d54d503228815cfab75659183c4f6bed42ac7e8f626733e48d9fc7967d66817"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.25.0/gh-infra_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/910280541"
+checksum = "sha256:61fb597f5a126ae234f3a396bad983ec31c1f0ae1df57e322a5b497fba0de0af"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.26.0/gh-infra_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/938086957"
 provenance = "github-attestations"
 
 [tools."github:babarot/gh-infra"."platforms.macos-arm64"]
-checksum = "sha256:acd1b5f89ebb233f8cd83f402ac00c8b941b67464ff1085233e5d00be97b0220"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.25.0/gh-infra_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/910280451"
+checksum = "sha256:74e4e2ba20d5fe23fa268e6df539394457fa65947c1aa8408b74648d937abc69"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.26.0/gh-infra_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/938087033"
 provenance = "github-attestations"
 
 [tools."github:babarot/gh-infra"."platforms.windows-x64"]
-checksum = "sha256:9b4af4bfddf8322218b0319df676bcef413e5df5bdf50ef517afe7b0c466dc14"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.25.0/gh-infra_windows_amd64.zip"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/910280531"
+checksum = "sha256:e4760b6128daeb1badf4d95ce3cdd755895d89f4a7a215b348af24e657cf1daa"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.26.0/gh-infra_windows_amd64.zip"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/938086947"
 provenance = "github-attestations"
 
 [[tools."github:nextest-rs/nextest"]]
