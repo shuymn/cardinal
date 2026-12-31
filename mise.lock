@@ -49,30 +49,30 @@ url_api = "https://api.github.com/repos/betterleaks/betterleaks/releases/assets/
 provenance = "cosign"
 
 [[tools."github:babarot/gh-infra"]]
-version = "0.26.0"
+version = "0.27.1"
 backend = "github:babarot/gh-infra"
 specifiers = ["0"]
 
 [tools."github:babarot/gh-infra"."platforms.linux-x64"]
-checksum = "sha256:61fb597f5a126ae234f3a396bad983ec31c1f0ae1df57e322a5b497fba0de0af"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.26.0/gh-infra_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/938086957"
+checksum = "sha256:901b10b0f7a1bd50a034a479d99663e7094a674e42139543c296ad8c553968c1"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.27.1/gh-infra_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/966529620"
 provenance = "github-attestations"
 
 [tools."github:babarot/gh-infra"."platforms.macos-arm64"]
-checksum = "sha256:74e4e2ba20d5fe23fa268e6df539394457fa65947c1aa8408b74648d937abc69"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.26.0/gh-infra_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/938087033"
+checksum = "sha256:ba8ec98dd3bf50c5e187c1dd6ea7a2796e13988b2a8e2998918a1210abc33413"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.27.1/gh-infra_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/966529529"
 provenance = "github-attestations"
 
 [tools."github:babarot/gh-infra"."platforms.windows-x64"]
-checksum = "sha256:e4760b6128daeb1badf4d95ce3cdd755895d89f4a7a215b348af24e657cf1daa"
-url = "https://github.com/babarot/gh-infra/releases/download/v0.26.0/gh-infra_windows_amd64.zip"
-url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/938086947"
+checksum = "sha256:f38ee2040bf3a21d1c5ceb54e8ae947548839a8866c857da14e13ff1a2de0ce0"
+url = "https://github.com/babarot/gh-infra/releases/download/v0.27.1/gh-infra_windows_amd64.zip"
+url_api = "https://api.github.com/repos/babarot/gh-infra/releases/assets/966529732"
 provenance = "github-attestations"
 
 [[tools."github:nextest-rs/nextest"]]
-version = "0.9.154"
+version = "0.9.155"
 backend = "github:nextest-rs/nextest"
 specifiers = ["0"]
 
@@ -80,21 +80,21 @@ specifiers = ["0"]
 version_prefix = "cargo-nextest-"
 
 [tools."github:nextest-rs/nextest"."platforms.linux-x64"]
-checksum = "sha256:4168dffaa1d41dd9490c7027e4f59fe654d0a139cebcc96bf418d42c7c4b0e31"
-url = "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/nextest-rs/nextest/releases/assets/882036753"
+checksum = "sha256:57a03a92e0777006803c182d1008645f63970ee1a6ccba205f06ae9971d3ded3"
+url = "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/nextest-rs/nextest/releases/assets/968468511"
 provenance = "github-attestations"
 
 [tools."github:nextest-rs/nextest"."platforms.macos-arm64"]
-checksum = "sha256:0418664e66de28e13d9e2cf8c3e0db947b2f59c6d5133c593538aef4e23f4ca8"
-url = "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-universal-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/nextest-rs/nextest/releases/assets/882059335"
+checksum = "sha256:af610191a52cf5a939385b49f5bdb2eea2800235a19ec71ea2a0e4e34fe0fec2"
+url = "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-universal-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/nextest-rs/nextest/releases/assets/968485188"
 provenance = "github-attestations"
 
 [tools."github:nextest-rs/nextest"."platforms.windows-x64"]
-checksum = "sha256:5e12f72b603894c6e0a2b2b8c4421e1a3009633ff6ef49be8c85be61f43a9e83"
-url = "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/nextest-rs/nextest/releases/assets/882050554"
+checksum = "sha256:ac1108241aad54000b9fd7b9617cbfc04e4c124b38dd67f56c911c4c4d672cdd"
+url = "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/nextest-rs/nextest/releases/assets/968487637"
 provenance = "github-attestations"
 
 [[tools."github:shuymn/pommitlint"]]
